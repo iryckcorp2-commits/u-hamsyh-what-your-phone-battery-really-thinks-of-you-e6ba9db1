@@ -59,7 +59,7 @@ jobs:
             --mcp none \
             --harness muse-app \
             --provider ipnext \
-            --model ipnext/avocado-5.17-v2 \
+            --model ipnext/p5.1-v5 \
             --effort default
       - name: Check entry
         env:
